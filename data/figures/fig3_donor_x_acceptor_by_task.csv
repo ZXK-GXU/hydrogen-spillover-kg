@@ -1,0 +1,109 @@
+application,donor_element,acceptor_family,systems
+co2_conversion,Cu,reducible_oxide,10
+co2_conversion,Pt,reducible_oxide,8
+co2_conversion,Ni,reducible_oxide,4
+co2_conversion,Pd,reducible_oxide,4
+co2_conversion,Pd,metal,3
+co2_conversion,Other donors,metal,2
+co2_conversion,Other donors,reducible_oxide,2
+co2_conversion,Pt,nonreducible_oxide,2
+co2_conversion,Co,metal,1
+co2_conversion,Co,reducible_oxide,1
+co2_conversion,Ni,nonreducible_oxide,1
+co2_conversion,Ni,zeolite,1
+co2_conversion,Other donors,sulfide,1
+co2_conversion,Pt,zeolite,1
+co2_conversion,Ru,carbon,1
+co2_conversion,Ru,nonreducible_oxide,1
+co2_conversion,Ru,reducible_oxide,1
+electrocatalytic_her,Other donors,metal,10
+electrocatalytic_her,Other donors,sulfide,9
+electrocatalytic_her,Pt,reducible_oxide,8
+electrocatalytic_her,Ru,reducible_oxide,7
+electrocatalytic_her,Pt,carbide,6
+electrocatalytic_her,Other donors,reducible_oxide,4
+electrocatalytic_her,Ni,metal,3
+electrocatalytic_her,Ni,reducible_oxide,3
+electrocatalytic_her,Other donors,carbon,3
+electrocatalytic_her,Pt,metal,3
+electrocatalytic_her,Pt,sulfide,3
+electrocatalytic_her,Ru,phosphide,3
+electrocatalytic_her,Other donors,carbide,2
+electrocatalytic_her,Other donors,hydroxide_or_ldh,2
+electrocatalytic_her,Other donors,nonreducible_oxide,2
+electrocatalytic_her,Other donors,other,2
+electrocatalytic_her,Pt,carbon,2
+electrocatalytic_her,Pt,hydroxide_or_ldh,2
+electrocatalytic_her,Ru,carbide,2
+electrocatalytic_her,Ru,metal,2
+electrocatalytic_her,Ru,sulfide,2
+electrocatalytic_her,Co,carbon,1
+electrocatalytic_her,Co,metal,1
+electrocatalytic_her,Co,reducible_oxide,1
+electrocatalytic_her,Co,sulfide,1
+electrocatalytic_her,Ni,carbon,1
+electrocatalytic_her,Ni,mof_or_cof,1
+electrocatalytic_her,Ni,other,1
+electrocatalytic_her,Ni,phosphide,1
+electrocatalytic_her,Pd,carbide,1
+electrocatalytic_her,Pd,metal,1
+electrocatalytic_her,Pd,reducible_oxide,1
+electrocatalytic_her,Pt,mof_or_cof,1
+electrocatalytic_her,Pt,nitride,1
+electrocatalytic_her,Pt,other,1
+electrocatalytic_her,Pt,phosphide,1
+electrocatalytic_her,Ru,hydroxide_or_ldh,1
+electrocatalytic_her,Ru,mxene,1
+electrocatalytic_her,Ru,nonreducible_oxide,1
+hydrogen_storage,Pd,carbon,14
+hydrogen_storage,Pt,mof_or_cof,12
+hydrogen_storage,Pt,carbon,5
+hydrogen_storage,Other donors,carbon,4
+hydrogen_storage,Co,carbon,3
+hydrogen_storage,Pd,mof_or_cof,3
+hydrogen_storage,Cu,metal,2
+hydrogen_storage,Ni,hydroxide_or_ldh,2
+hydrogen_storage,Pt,reducible_oxide,2
+hydrogen_storage,Ru,carbon,2
+hydrogen_storage,Ni,carbon,1
+hydrogen_storage,Ni,hydride,1
+hydrogen_storage,Other donors,mof_or_cof,1
+hydrogen_storage,Other donors,other,1
+hydrogen_storage,Other donors,reducible_oxide,1
+hydrogen_storage,Pd,reducible_oxide,1
+hydrogen_storage,Ru,nonreducible_oxide,1
+thermal_hydrogenation,Pt,reducible_oxide,22
+thermal_hydrogenation,Pd,reducible_oxide,14
+thermal_hydrogenation,Pt,zeolite,10
+thermal_hydrogenation,Pt,mof_or_cof,9
+thermal_hydrogenation,Pt,metal,7
+thermal_hydrogenation,Pt,nonreducible_oxide,7
+thermal_hydrogenation,Ni,carbon,6
+thermal_hydrogenation,Pd,metal,5
+thermal_hydrogenation,Pd,mof_or_cof,5
+thermal_hydrogenation,Pd,nitride,5
+thermal_hydrogenation,Pd,nonreducible_oxide,5
+thermal_hydrogenation,Other donors,reducible_oxide,4
+thermal_hydrogenation,Ru,metal,4
+thermal_hydrogenation,Ru,reducible_oxide,4
+thermal_hydrogenation,Pd,other,3
+thermal_hydrogenation,Pt,carbide,3
+thermal_hydrogenation,Cu,reducible_oxide,2
+thermal_hydrogenation,Ni,nitride,2
+thermal_hydrogenation,Ni,reducible_oxide,2
+thermal_hydrogenation,Other donors,metal,2
+thermal_hydrogenation,Pd,carbide,2
+thermal_hydrogenation,Pd,carbon,2
+thermal_hydrogenation,Ru,zeolite,2
+thermal_hydrogenation,Co,carbon,1
+thermal_hydrogenation,Co,nonreducible_oxide,1
+thermal_hydrogenation,Cu,metal,1
+thermal_hydrogenation,Ni,metal,1
+thermal_hydrogenation,Ni,nonreducible_oxide,1
+thermal_hydrogenation,Ni,other,1
+thermal_hydrogenation,Ni,zeolite,1
+thermal_hydrogenation,Other donors,carbon,1
+thermal_hydrogenation,Pd,mxene,1
+thermal_hydrogenation,Pd,zeolite,1
+thermal_hydrogenation,Pt,hydroxide_or_ldh,1
+thermal_hydrogenation,Pt,phosphide,1

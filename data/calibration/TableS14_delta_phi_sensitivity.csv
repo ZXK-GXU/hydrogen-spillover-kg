@@ -1,0 +1,5 @@
+subset,description,n_pairs,n_papers,spearman_rho,spearman_p,cluster_boot_ci95_low,cluster_boot_ci95_high,pearson_r,pearson_p
+Full_verified_kinetic_G1_plus_G2,All 16 PDF-verified own-work kinetic pairs,16,10,0.2206,0.411666,-0.4182,0.8089,0.0121,0.964451
+Excl_high_barrier_4.04eV_only,"Excludes HSP_0158/S2 (Pd/WO3, |dPhi|=2.23 eV, dE_TS=4.04 eV)",15,10,0.15,0.59363,-0.4891,0.75,-0.3126,0.256606
+G1_pristine_cross_interface_only,"Excludes 2 G2 hydrogenated intra-phase reverse points with oxide Phi>9 eV (HSP_0370, HSP_0030)",14,8,0.6967,0.005629,0.3911,0.9559,0.8278,0.000257
+Excl_all_3_extreme_points,"Excludes HSP_0370, HSP_0030, and HSP_0158/S2",13,8,0.6209,0.023538,0.3271,0.9423,0.3189,0.288183

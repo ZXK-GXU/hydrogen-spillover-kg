@@ -1,0 +1,6 @@
+paper_id,n_pairs,origin,within_paper_rho,concordant
+HSP_0040,2,recall,1.0,True
+HSP_0100,3,registry,1.0,True
+HSP_0130,2,registry,1.0,True
+HSP_0145,2,registry,1.0,True
+HSP_0158,2,registry,1.0,True

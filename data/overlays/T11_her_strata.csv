@@ -1,0 +1,9 @@
+electrolyte_class,current_density_mA_cm2,rows,papers,spillover_rows,spillover_papers,reference_rows,spill_min_mV,spill_median_mV,spill_max_mV,spill_iqr_mV,papers_with_in_cell_reference,in_paper_wins,in_paper_gain_median_mV,in_paper_gain_max_mV,same_material_in_2plus_papers,same_material_detail,distinct_system_keys
+1 M KOH,10,32,29,29,29,3,8.0,25.0,214.0,39.0,3,3,56.3,111.0,0,,29
+0.5 M H2SO4,10,25,21,22,21,3,5.7,25.5,80.0,10.3,2,2,13.0,21.0,0,,22
+1 M KOH,1000,8,7,7,7,1,146.0,184.0,340.0,33.5,1,1,132.0,132.0,0,,7
+neutral,10,6,5,5,5,1,36.0,53.8,142.0,33.0,1,1,74.39999999999999,74.39999999999999,0,,5
+acidic (other),10,6,4,4,4,2,12.2,27.645,68.0,31.4175,1,1,18.0,18.0,0,,4
+1 M KOH,100,4,4,4,4,0,34.0,83.5,98.0,19.75,0,0,,,0,,4
+0.5 M H2SO4,100,4,3,3,3,1,32.5,108.0,152.0,59.75,1,1,129.0,129.0,0,,3
+seawater,10,3,3,3,3,0,23.0,94.0,146.0,61.5,0,0,,,0,,3

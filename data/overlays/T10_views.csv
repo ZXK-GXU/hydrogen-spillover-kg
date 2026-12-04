@@ -1,0 +1,319 @@
+analysis,view,metric,value
+K1,V0_as_extracted,indicator_items,455
+K1,V0_as_extracted,surrogate_items,155
+K1,V0_as_extracted,surrogate_share_of_indicator,0.3407
+K1,V0_as_extracted,surrogate_papers,72
+K1,V0_as_extracted,surrogate_claims,143
+K1,V0_as_extracted,downgraded_claims,71
+K1,V0_as_extracted,downgraded_own_claims,71
+K1,V0_as_extracted,all_surrogate_claims,41
+K1,V0_as_extracted,own_declared_L0,10
+K1,V0_as_extracted,own_declared_L1,132
+K1,V0_as_extracted,own_declared_L2,468
+K1,V0_as_extracted,own_declared_L3,405
+K1,V0_as_extracted,own_declared_L4,22
+K1,V0_as_extracted,own_corrected_L0,47
+K1,V0_as_extracted,own_corrected_L1,140
+K1,V0_as_extracted,own_corrected_L2,478
+K1,V0_as_extracted,own_corrected_L3,350
+K1,V0_as_extracted,own_corrected_L4,22
+K1,V0_as_extracted,own_L4_claims,22
+K1,V0_as_extracted,own_L4_papers,14
+K1,V0_as_extracted,l4_evidence_items,31
+K1,V0_as_extracted,l4_evidence_papers,14
+K1,V0_as_extracted,l4_strict_survivors,24
+K1,V0_as_extracted,recall_added_l4_papers,
+K1,V0_as_extracted,recall_added_l4_items,
+K1,V1a_surrogate_flags_corrected,indicator_items,455
+K1,V1a_surrogate_flags_corrected,surrogate_items,124
+K1,V1a_surrogate_flags_corrected,surrogate_share_of_indicator,0.2725
+K1,V1a_surrogate_flags_corrected,surrogate_papers,58
+K1,V1a_surrogate_flags_corrected,surrogate_claims,120
+K1,V1a_surrogate_flags_corrected,downgraded_claims,60
+K1,V1a_surrogate_flags_corrected,downgraded_own_claims,60
+K1,V1a_surrogate_flags_corrected,all_surrogate_claims,26
+K1,V1a_surrogate_flags_corrected,own_declared_L0,10
+K1,V1a_surrogate_flags_corrected,own_declared_L1,132
+K1,V1a_surrogate_flags_corrected,own_declared_L2,468
+K1,V1a_surrogate_flags_corrected,own_declared_L3,405
+K1,V1a_surrogate_flags_corrected,own_declared_L4,22
+K1,V1a_surrogate_flags_corrected,own_corrected_L0,36
+K1,V1a_surrogate_flags_corrected,own_corrected_L1,139
+K1,V1a_surrogate_flags_corrected,own_corrected_L2,488
+K1,V1a_surrogate_flags_corrected,own_corrected_L3,352
+K1,V1a_surrogate_flags_corrected,own_corrected_L4,22
+K1,V1a_surrogate_flags_corrected,own_L4_claims,22
+K1,V1a_surrogate_flags_corrected,own_L4_papers,14
+K1,V1a_surrogate_flags_corrected,l4_evidence_items,31
+K1,V1a_surrogate_flags_corrected,l4_evidence_papers,14
+K1,V1a_surrogate_flags_corrected,l4_strict_survivors,24
+K1,V1a_surrogate_flags_corrected,recall_added_l4_papers,
+K1,V1a_surrogate_flags_corrected,recall_added_l4_items,
+K1,V1b_plus_l4_levels_corrected,indicator_items,455
+K1,V1b_plus_l4_levels_corrected,surrogate_items,124
+K1,V1b_plus_l4_levels_corrected,surrogate_share_of_indicator,0.2725
+K1,V1b_plus_l4_levels_corrected,surrogate_papers,58
+K1,V1b_plus_l4_levels_corrected,surrogate_claims,120
+K1,V1b_plus_l4_levels_corrected,downgraded_claims,69
+K1,V1b_plus_l4_levels_corrected,downgraded_own_claims,69
+K1,V1b_plus_l4_levels_corrected,all_surrogate_claims,26
+K1,V1b_plus_l4_levels_corrected,own_declared_L0,10
+K1,V1b_plus_l4_levels_corrected,own_declared_L1,132
+K1,V1b_plus_l4_levels_corrected,own_declared_L2,468
+K1,V1b_plus_l4_levels_corrected,own_declared_L3,405
+K1,V1b_plus_l4_levels_corrected,own_declared_L4,22
+K1,V1b_plus_l4_levels_corrected,own_corrected_L0,36
+K1,V1b_plus_l4_levels_corrected,own_corrected_L1,139
+K1,V1b_plus_l4_levels_corrected,own_corrected_L2,490
+K1,V1b_plus_l4_levels_corrected,own_corrected_L3,359
+K1,V1b_plus_l4_levels_corrected,own_corrected_L4,13
+K1,V1b_plus_l4_levels_corrected,own_L4_claims,13
+K1,V1b_plus_l4_levels_corrected,own_L4_papers,8
+K1,V1b_plus_l4_levels_corrected,l4_evidence_items,19
+K1,V1b_plus_l4_levels_corrected,l4_evidence_papers,8
+K1,V1b_plus_l4_levels_corrected,l4_strict_survivors,18
+K1,V1b_plus_l4_levels_corrected,recall_added_l4_papers,
+K1,V1b_plus_l4_levels_corrected,recall_added_l4_items,
+K1,V2_plus_recall_additions,indicator_items,455
+K1,V2_plus_recall_additions,surrogate_items,124
+K1,V2_plus_recall_additions,surrogate_share_of_indicator,0.2725
+K1,V2_plus_recall_additions,surrogate_papers,58
+K1,V2_plus_recall_additions,surrogate_claims,120
+K1,V2_plus_recall_additions,downgraded_claims,69
+K1,V2_plus_recall_additions,downgraded_own_claims,69
+K1,V2_plus_recall_additions,all_surrogate_claims,26
+K1,V2_plus_recall_additions,own_declared_L0,10
+K1,V2_plus_recall_additions,own_declared_L1,132
+K1,V2_plus_recall_additions,own_declared_L2,468
+K1,V2_plus_recall_additions,own_declared_L3,405
+K1,V2_plus_recall_additions,own_declared_L4,22
+K1,V2_plus_recall_additions,own_corrected_L0,36
+K1,V2_plus_recall_additions,own_corrected_L1,139
+K1,V2_plus_recall_additions,own_corrected_L2,490
+K1,V2_plus_recall_additions,own_corrected_L3,359
+K1,V2_plus_recall_additions,own_corrected_L4,13
+K1,V2_plus_recall_additions,own_L4_claims,13
+K1,V2_plus_recall_additions,own_L4_papers,11
+K1,V2_plus_recall_additions,l4_evidence_items,19
+K1,V2_plus_recall_additions,l4_evidence_papers,11
+K1,V2_plus_recall_additions,l4_strict_survivors,18
+K1,V2_plus_recall_additions,recall_added_l4_papers,3.0
+K1,V2_plus_recall_additions,recall_added_l4_items,3.0
+K2,V0_as_extracted,own_claims_in_population,689
+K2,V0_as_extracted,pairs,531
+K2,V0_as_extracted,single_paper_pairs,517
+K2,V0_as_extracted,multi_paper_pairs,14
+K2,V0_as_extracted,single_paper_share,0.9736
+K2,V0_as_extracted,direction_conflicts,5
+K2,V0_as_extracted,conflict_keys,Au|TiO2;Pt|TiO2;Pt|Al2O3;Pt|Au;Pt|MgO
+K2,V0_as_extracted,excluded_claims,
+K2,V0_as_extracted,redirected_claims,
+K2,V0_as_extracted,rekeyed_claims,
+K2,V0_as_extracted,merged_key_pairs,
+K2,V0_as_extracted,merges,
+K2,V1_second_read_corrected,own_claims_in_population,689
+K2,V1_second_read_corrected,pairs,531
+K2,V1_second_read_corrected,single_paper_pairs,517
+K2,V1_second_read_corrected,multi_paper_pairs,14
+K2,V1_second_read_corrected,single_paper_share,0.9736
+K2,V1_second_read_corrected,direction_conflicts,5
+K2,V1_second_read_corrected,conflict_keys,Au|TiO2;Pt|rutile TiO2;Pt|Al2O3;Pt|Au;Pt|MgO
+K2,V1_second_read_corrected,excluded_claims,0.0
+K2,V1_second_read_corrected,redirected_claims,3.0
+K2,V1_second_read_corrected,rekeyed_claims,1.0
+K2,V1_second_read_corrected,merged_key_pairs,
+K2,V1_second_read_corrected,merges,
+K2,V2_near_duplicate_keys_merged,own_claims_in_population,689
+K2,V2_near_duplicate_keys_merged,pairs,527
+K2,V2_near_duplicate_keys_merged,single_paper_pairs,512
+K2,V2_near_duplicate_keys_merged,multi_paper_pairs,15
+K2,V2_near_duplicate_keys_merged,single_paper_share,0.9715
+K2,V2_near_duplicate_keys_merged,direction_conflicts,5
+K2,V2_near_duplicate_keys_merged,conflict_keys,Pt|Al2O3;Au|TiO2;Pt|rutile TiO2;Pt|Au;Pt|MgO
+K2,V2_near_duplicate_keys_merged,excluded_claims,
+K2,V2_near_duplicate_keys_merged,redirected_claims,
+K2,V2_near_duplicate_keys_merged,rekeyed_claims,
+K2,V2_near_duplicate_keys_merged,merged_key_pairs,4.0
+K2,V2_near_duplicate_keys_merged,merges,Pt|g-Al2O3->Pt|Al2O3;Pt|MoO3-x->Pt|MoO3;Ru|TiO2-x->Ru|TiO2;Pd|WO3/W->Pd|WO3
+K3,V0_all_pairs,n,20
+K3,V0_all_pairs,papers,11
+K3,V0_all_pairs,rho,0.6625
+K3,V0_all_pairs,ci_low,0.3029
+K3,V0_all_pairs,ci_high,0.9108
+K3,V0_all_pairs,perm_p,0.002
+K3,V0_all_pairs,rho_paper_medians,0.7727
+K3,V1_own_values_only (drop cited HSP_0269),n,17
+K3,V1_own_values_only (drop cited HSP_0269),papers,10
+K3,V1_own_values_only (drop cited HSP_0269),rho,0.6511
+K3,V1_own_values_only (drop cited HSP_0269),ci_low,0.2582
+K3,V1_own_values_only (drop cited HSP_0269),ci_high,0.9224
+K3,V1_own_values_only (drop cited HSP_0269),perm_p,0.0035
+K3,V1_own_values_only (drop cited HSP_0269),rho_paper_medians,0.7212
+K3,V1_dft_only (drop cited + UPS),n,14
+K3,V1_dft_only (drop cited + UPS),papers,8
+K3,V1_dft_only (drop cited + UPS),rho,0.5281
+K3,V1_dft_only (drop cited + UPS),ci_low,0.0994
+K3,V1_dft_only (drop cited + UPS),ci_high,0.9548
+K3,V1_dft_only (drop cited + UPS),perm_p,0.0565
+K3,V1_dft_only (drop cited + UPS),rho_paper_medians,0.619
+K3,V1_explicit_delta_phi_definition,n,10
+K3,V1_explicit_delta_phi_definition,papers,5
+K3,V1_explicit_delta_phi_definition,rho,0.5457
+K3,V1_explicit_delta_phi_definition,ci_low,0.233
+K3,V1_explicit_delta_phi_definition,ci_high,0.975
+K3,V1_explicit_delta_phi_definition,perm_p,0.1074
+K3,V1_explicit_delta_phi_definition,rho_paper_medians,0.7
+K3,V1_dft_and_explicit_definition,n,7
+K3,V1_dft_and_explicit_definition,papers,4
+K3,V1_dft_and_explicit_definition,rho,0.4505
+K3,V1_dft_and_explicit_definition,ci_low,0.25
+K3,V1_dft_and_explicit_definition,ci_high,1.0
+K3,V1_dft_and_explicit_definition,perm_p,0.3043
+K3,V1_dft_and_explicit_definition,rho_paper_medians,0.4
+K3,"V1_signed_delta_phi (donor minus acceptor, recovered signs)",n,9
+K3,"V1_signed_delta_phi (donor minus acceptor, recovered signs)",papers,6
+K3,"V1_signed_delta_phi (donor minus acceptor, recovered signs)",rho,0.7667
+K3,"V1_signed_delta_phi (donor minus acceptor, recovered signs)",ci_low,0.3333
+K3,"V1_signed_delta_phi (donor minus acceptor, recovered signs)",ci_high,1.0
+K3,"V1_signed_delta_phi (donor minus acceptor, recovered signs)",perm_p,0.024
+K3,"V1_signed_delta_phi (donor minus acceptor, recovered signs)",rho_paper_medians,0.8857
+K3,V2_all_pairs_plus_recall,n,34
+K3,V2_all_pairs_plus_recall,papers,23
+K3,V2_all_pairs_plus_recall,rho,0.3549
+K3,V2_all_pairs_plus_recall,ci_low,-0.014
+K3,V2_all_pairs_plus_recall,ci_high,0.628
+K3,V2_all_pairs_plus_recall,perm_p,0.0365
+K3,V2_all_pairs_plus_recall,rho_paper_medians,0.3343
+K3,V2_own_values_plus_recall,n,30
+K3,V2_own_values_plus_recall,papers,21
+K3,V2_own_values_plus_recall,rho,0.3184
+K3,V2_own_values_plus_recall,ci_low,-0.114
+K3,V2_own_values_plus_recall,ci_high,0.6386
+K3,V2_own_values_plus_recall,perm_p,0.1019
+K3,V2_own_values_plus_recall,rho_paper_medians,0.2663
+K3,V2_dft_only_plus_recall,n,27
+K3,V2_dft_only_plus_recall,papers,19
+K3,V2_dft_only_plus_recall,rho,0.181
+K3,V2_dft_only_plus_recall,ci_low,-0.1861
+K3,V2_dft_only_plus_recall,ci_high,0.5536
+K3,V2_dft_only_plus_recall,perm_p,0.3608
+K3,V2_dft_only_plus_recall,rho_paper_medians,0.1368
+K3,V2_dft_only_plus_recall_high_confidence,n,26
+K3,V2_dft_only_plus_recall_high_confidence,papers,18
+K3,V2_dft_only_plus_recall_high_confidence,rho,0.2407
+K3,V2_dft_only_plus_recall_high_confidence,ci_low,-0.1546
+K3,V2_dft_only_plus_recall_high_confidence,ci_high,0.6262
+K3,V2_dft_only_plus_recall_high_confidence,perm_p,0.2259
+K3,V2_dft_only_plus_recall_high_confidence,rho_paper_medians,0.2095
+K3,V2_recall_pairs_alone,n,13
+K3,V2_recall_pairs_alone,papers,11
+K3,V2_recall_pairs_alone,rho,0.1593
+K3,V2_recall_pairs_alone,ci_low,-0.5742
+K3,V2_recall_pairs_alone,ci_high,0.7482
+K3,V2_recall_pairs_alone,perm_p,0.6082
+K3,V2_recall_pairs_alone,rho_paper_medians,0.1545
+K3,V3_own_values_plus_author_confirmed_recall,n,22
+K3,V3_own_values_plus_author_confirmed_recall,papers,14
+K3,V3_own_values_plus_author_confirmed_recall,rho,0.3592
+K3,V3_own_values_plus_author_confirmed_recall,ci_low,-0.1327
+K3,V3_own_values_plus_author_confirmed_recall,ci_high,0.7329
+K3,V3_own_values_plus_author_confirmed_recall,perm_p,0.097
+K3,V3_own_values_plus_author_confirmed_recall,rho_paper_medians,0.2703
+K3,V3_dft_only_plus_author_confirmed_recall,n,19
+K3,V3_dft_only_plus_author_confirmed_recall,papers,12
+K3,V3_dft_only_plus_author_confirmed_recall,rho,0.1694
+K3,V3_dft_only_plus_author_confirmed_recall,ci_low,-0.3558
+K3,V3_dft_only_plus_author_confirmed_recall,ci_high,0.678
+K3,V3_dft_only_plus_author_confirmed_recall,perm_p,0.4973
+K3,V3_dft_only_plus_author_confirmed_recall,rho_paper_medians,0.0629
+K3,V3_dft_only_plus_author_confirmed_recall_drop_phi_gt_9eV,n,17
+K3,V3_dft_only_plus_author_confirmed_recall_drop_phi_gt_9eV,papers,10
+K3,V3_dft_only_plus_author_confirmed_recall_drop_phi_gt_9eV,rho,0.5162
+K3,V3_dft_only_plus_author_confirmed_recall_drop_phi_gt_9eV,ci_low,0.1702
+K3,V3_dft_only_plus_author_confirmed_recall_drop_phi_gt_9eV,ci_high,0.8768
+K3,V3_dft_only_plus_author_confirmed_recall_drop_phi_gt_9eV,perm_p,0.0455
+K3,V3_dft_only_plus_author_confirmed_recall_drop_phi_gt_9eV,rho_paper_medians,0.5879
+K3,V3_strict_kinetic_barrier (registry kinetic wording + confirmed recall),n,9
+K3,V3_strict_kinetic_barrier (registry kinetic wording + confirmed recall),papers,7
+K3,V3_strict_kinetic_barrier (registry kinetic wording + confirmed recall),rho,0.0333
+K3,V3_strict_kinetic_barrier (registry kinetic wording + confirmed recall),ci_low,-0.8667
+K3,V3_strict_kinetic_barrier (registry kinetic wording + confirmed recall),ci_high,0.8448
+K3,V3_strict_kinetic_barrier (registry kinetic wording + confirmed recall),perm_p,0.952
+K3,V3_strict_kinetic_barrier (registry kinetic wording + confirmed recall),rho_paper_medians,0.0
+K3,V3_strict_kinetic_barrier_drop_phi_gt_9eV,n,7
+K3,V3_strict_kinetic_barrier_drop_phi_gt_9eV,papers,5
+K3,V3_strict_kinetic_barrier_drop_phi_gt_9eV,rho,0.6786
+K3,V3_strict_kinetic_barrier_drop_phi_gt_9eV,ci_low,0.0323
+K3,V3_strict_kinetic_barrier_drop_phi_gt_9eV,ci_high,1.0
+K3,V3_strict_kinetic_barrier_drop_phi_gt_9eV,perm_p,0.1064
+K3,V3_strict_kinetic_barrier_drop_phi_gt_9eV,rho_paper_medians,0.7
+K3,V3_author_rejected_recall_alone,n,9
+K3,V3_author_rejected_recall_alone,papers,8
+K3,V3_author_rejected_recall_alone,rho,0.6333
+K3,V3_author_rejected_recall_alone,ci_low,-0.0783
+K3,V3_author_rejected_recall_alone,ci_high,0.9747
+K3,V3_author_rejected_recall_alone,perm_p,0.08
+K3,V3_author_rejected_recall_alone,rho_paper_medians,0.7143
+K3,V4_author_kinetic_all_incl_cited,n,19
+K3,V4_author_kinetic_all_incl_cited,papers,11
+K3,V4_author_kinetic_all_incl_cited,rho,0.3272
+K3,V4_author_kinetic_all_incl_cited,ci_low,-0.2775
+K3,V4_author_kinetic_all_incl_cited,ci_high,0.822
+K3,V4_author_kinetic_all_incl_cited,perm_p,0.1719
+K3,V4_author_kinetic_all_incl_cited,rho_paper_medians,0.1595
+K3,V4_author_kinetic_own_values,n,16
+K3,V4_author_kinetic_own_values,papers,10
+K3,V4_author_kinetic_own_values,rho,0.2206
+K3,V4_author_kinetic_own_values,ci_low,-0.4256
+K3,V4_author_kinetic_own_values,ci_high,0.7753
+K3,V4_author_kinetic_own_values,perm_p,0.4163
+K3,V4_author_kinetic_own_values,rho_paper_medians,0.0909
+K3,V4_author_kinetic_dft_only,n,14
+K3,V4_author_kinetic_dft_only,papers,9
+K3,V4_author_kinetic_dft_only,rho,0.2
+K3,V4_author_kinetic_dft_only,ci_low,-0.5115
+K3,V4_author_kinetic_dft_only,ci_high,0.854
+K3,V4_author_kinetic_dft_only,perm_p,0.4978
+K3,V4_author_kinetic_dft_only,rho_paper_medians,0.0833
+K3,V4_author_kinetic_dft_only_drop_phi_gt_9eV,n,12
+K3,V4_author_kinetic_dft_only_drop_phi_gt_9eV,papers,7
+K3,V4_author_kinetic_dft_only_drop_phi_gt_9eV,rho,0.7343
+K3,V4_author_kinetic_dft_only_drop_phi_gt_9eV,ci_low,0.3363
+K3,V4_author_kinetic_dft_only_drop_phi_gt_9eV,ci_high,1.0
+K3,V4_author_kinetic_dft_only_drop_phi_gt_9eV,perm_p,0.007
+K3,V4_author_kinetic_dft_only_drop_phi_gt_9eV,rho_paper_medians,0.7857
+K3,V4_author_kinetic_dft_only_drop_value_conflicts,n,12
+K3,V4_author_kinetic_dft_only_drop_value_conflicts,papers,9
+K3,V4_author_kinetic_dft_only_drop_value_conflicts,rho,0.1678
+K3,V4_author_kinetic_dft_only_drop_value_conflicts,ci_low,-0.6125
+K3,V4_author_kinetic_dft_only_drop_value_conflicts,ci_high,0.8621
+K3,V4_author_kinetic_dft_only_drop_value_conflicts,perm_p,0.6037
+K3,V4_author_kinetic_dft_only_drop_value_conflicts,rho_paper_medians,0.05
+K3,V4_author_kinetic_dft_only_drop_conflicts_and_phi_gt_9eV,n,10
+K3,V4_author_kinetic_dft_only_drop_conflicts_and_phi_gt_9eV,papers,7
+K3,V4_author_kinetic_dft_only_drop_conflicts_and_phi_gt_9eV,rho,0.7697
+K3,V4_author_kinetic_dft_only_drop_conflicts_and_phi_gt_9eV,ci_low,0.2727
+K3,V4_author_kinetic_dft_only_drop_conflicts_and_phi_gt_9eV,ci_high,1.0
+K3,V4_author_kinetic_dft_only_drop_conflicts_and_phi_gt_9eV,perm_p,0.0145
+K3,V4_author_kinetic_dft_only_drop_conflicts_and_phi_gt_9eV,rho_paper_medians,0.7143
+K3,V4_author_kinetic_dft_only_alt_conflict_values,n,14
+K3,V4_author_kinetic_dft_only_alt_conflict_values,papers,9
+K3,V4_author_kinetic_dft_only_alt_conflict_values,rho,0.2308
+K3,V4_author_kinetic_dft_only_alt_conflict_values,ci_low,-0.4884
+K3,V4_author_kinetic_dft_only_alt_conflict_values,ci_high,0.8662
+K3,V4_author_kinetic_dft_only_alt_conflict_values,perm_p,0.4353
+K3,V4_author_kinetic_dft_only_alt_conflict_values,rho_paper_medians,0.0833
+K3,V4_registry_author_kinetic_own_alone,n,11
+K3,V4_registry_author_kinetic_own_alone,papers,6
+K3,V4_registry_author_kinetic_own_alone,rho,0.8
+K3,V4_registry_author_kinetic_own_alone,ci_low,0.6313
+K3,V4_registry_author_kinetic_own_alone,ci_high,1.0
+K3,V4_registry_author_kinetic_own_alone,perm_p,0.0045
+K3,V4_registry_author_kinetic_own_alone,rho_paper_medians,0.9429
+K3,V4_thermodynamic_steps_alone (registry + recall),n,11
+K3,V4_thermodynamic_steps_alone (registry + recall),papers,8
+K3,V4_thermodynamic_steps_alone (registry + recall),rho,0.7364
+K3,V4_thermodynamic_steps_alone (registry + recall),ci_low,0.125
+K3,V4_thermodynamic_steps_alone (registry + recall),ci_high,0.9464
+K3,V4_thermodynamic_steps_alone (registry + recall),perm_p,0.0125
+K3,V4_thermodynamic_steps_alone (registry + recall),rho_paper_medians,0.8095

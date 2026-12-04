@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Hydrogen Spillover Evidence</title>
+  <meta name="description" content="Hydrogen spillover literature evidence explorer: claims, measurements, audit and manuscript checks, each traceable to its source record.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/bundle.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">跳到内容</a>
+<header class="nav" id="nav">
+  <a class="brand" href="#overview">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#019af7"/><stop offset="1" stop-color="#2344e7"/></linearGradient></defs>
+      <circle cx="16" cy="16" r="14" fill="none" stroke="url(#bg1)" stroke-width="2.4"/>
+      <circle cx="16" cy="16" r="5.4" fill="url(#bg1)"/>
+      <circle cx="16" cy="4.4" r="2.6" fill="#01c7b9"/>
+      <circle cx="26" cy="22" r="2.2" fill="#019af7"/>
+      <circle cx="6" cy="22" r="2.2" fill="#2344e7"/>
+    </svg>
+    <span data-en="Hydrogen Spillover Evidence">氢溢流证据库</span>
+  </a>
+  <nav class="nav-links" aria-label="Views">
+    <a href="#overview" data-view="overview" data-en="Overview">总览</a>
+    <a href="#papers" data-view="papers" data-en="Papers">文献</a>
+    <a href="#evidence" data-view="evidence" data-en="Evidence">证据</a>
+    <a href="#audit" data-view="audit" data-en="Audit">审计</a>
+    <a href="#descriptors" data-view="descriptors" data-en="Descriptors">描述符</a>
+    <a href="#validation" data-view="validation" data-en="Validation">验证</a>
+    <a href="#manuscript" data-view="manuscript" data-en="Manuscript check">稿件核对</a>
+  </nav>
+  <form id="global-search-form" role="search"><label class="sr-only" for="global-search" data-en="Search">搜索</label><input id="global-search" type="search" placeholder="搜索材料、论文、引文…" autocomplete="off"></form>
+  <button id="lang-toggle" type="button" lang="en">EN</button>
+</header>
+<main id="main" tabindex="-1"><div class="loading" data-en="Loading…">正在加载…</div></main>
+<footer class="foot"><div class="wrap foot-inner"><span id="footer-source"></span><span id="current-view" class="sr-only"></span><button id="export-provenance" type="button" data-en="Export provenance">导出来源信息</button></div></footer>
+<dialog id="record-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow-sm" data-en="Source record">原始记录</span><button id="close-dialog" type="button" aria-label="关闭" data-en="Close">关闭</button></div><div id="dialog-body"></div></dialog>
+<noscript>Enable JavaScript to view this page. / 请启用 JavaScript 后查看。</noscript>
+</body>
+</html>

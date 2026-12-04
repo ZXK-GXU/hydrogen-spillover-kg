@@ -1,0 +1,228 @@
+table,column,type,description,non_empty,rows
+T14_author_check_recall_pairs,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,14,14
+T14_author_check_recall_pairs,system_id,str,体系（donor|acceptor）,14,14
+T14_author_check_recall_pairs,delta_phi_expression,str,ΔΦ 原文表达式（如 5.08-4.81=0.27）,14,14
+T14_author_check_recall_pairs,barrier_eV,str,势垒原文值 (eV),14,14
+T14_author_check_recall_pairs,author_verdict,str,作者判断原文：数值正确 / 数值有误 / 不应配对,14,14
+T14_author_check_recall_pairs,author_pairable,bool,作者是否认可该配对进入动力学势垒分析,14,14
+T14_author_check_recall_pairs,reason_category,str,confirmed_kinetic / thermodynamic_step_not_kinetic_barrier / definition_unverified / method_or_definition_mismatch / cited_value,14,14
+T14_author_check_recall_pairs,author_note,str,作者核对备注（含页码与图号）,14,14
+T15_author_check_l4_demotions,item_key,str,复核条目键：<population>|paper_id|item_id,12,12
+T15_author_check_l4_demotions,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,12,12
+T15_author_check_l4_demotions,claim_id,str,"论文内 claim 编号（C1, C2, …）",12,12
+T15_author_check_l4_demotions,evidence_index,int,claim 内证据序号,12,12
+T15_author_check_l4_demotions,model_corrected_level,str,模型复核建议等级,12,12
+T15_author_check_l4_demotions,author_verdict,str,作者判断原文,12,12
+T15_author_check_l4_demotions,author_agrees_demotion,bool,作者是否同意降级,12,12
+T15_author_check_l4_demotions,author_level,str,作者给出的等级,12,12
+T15_author_check_l4_demotions,author_note,str,作者核对备注,12,12
+T16_author_check_registry_barrier_kind,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,20,20
+T16_author_check_registry_barrier_kind,system_id,str,记录中的体系编号（S1…）,20,20
+T16_author_check_registry_barrier_kind,regex_kind,str,按引文措辞的正则初判：kinetic / thermodynamic_step / unclear,20,20
+T16_author_check_registry_barrier_kind,author_kind,str,作者判定：kinetic / thermodynamic_step / definition_unverified,20,20
+T16_author_check_registry_barrier_kind,x_value_registry,float,记录所用 ΔΦ (eV),20,20
+T16_author_check_registry_barrier_kind,y_value_registry,float,记录所用势垒 (eV),20,20
+T16_author_check_registry_barrier_kind,method_registry,str,记录所标方法：DFT / UPS / cited,20,20
+T16_author_check_registry_barrier_kind,y_value_author,float,作者要求改用的势垒值 (eV)，空为不改,2,20
+T16_author_check_registry_barrier_kind,method_x_author,str,作者更正的功函数方法，空为不改,2,20
+T16_author_check_registry_barrier_kind,value_conflict,str,原文图文冲突：x / y / 空,2,20
+T16_author_check_registry_barrier_kind,conflict_alt_value,float,冲突的另一印出值 (eV),2,20
+T16_author_check_registry_barrier_kind,override_reason,str,值/方法更正与冲突的依据（摘自作者备注）,6,20
+T16_author_check_registry_barrier_kind,author_note,str,作者核对备注（含页码与图号）,20,20
+T01_claims_levels,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,1704,1704
+T01_claims_levels,claim_id,str,"论文内 claim 编号（C1, C2, …）",1704,1704
+T01_claims_levels,provenance,str,this_paper（论文自身工作）/ cited（转述他文）,1704,1704
+T01_claims_levels,system_key,str,标准化体系键 donor|acceptor，用于跨论文配对,1704,1704
+T01_claims_levels,acceptor_family_norm,str,受体家族：reducible_oxide / nonreducible_oxide / metal / carbon / sulfide / carbide / zeolite / mof_or_cof / other,1704,1704
+T01_claims_levels,direction,str,溢流方向：forward_donor_to_acceptor / reverse_acceptor_to_donor / bidirectional / not_observed / suppressed_by_design / unclear,1704,1704
+T01_claims_levels,carrier,str,迁移物种：H_atom / proton_electron / hydride / unclear 等,1704,1704
+T01_claims_levels,driving_forces,str,驱动力标签，分号分隔,1687,1704
+T01_claims_levels,application,str,"应用场景（electrocatalytic_her, thermal_hydrogenation, hydrogen_storage, …）",1704,1704
+T01_claims_levels,declared_level,str,抽取时判定的证据等级 L0–L4,1704,1704
+T01_claims_levels,v0_corrected_level,str,替代受体审计后的等级（v3 口径）,1704,1704
+T01_claims_levels,v1b_corrected_level,str,第二遍逐条复核后的等级（v4 口径）,1704,1704
+T01_claims_levels,n_evidence,int,该 claim 的证据条数,1704,1704
+T01_claims_levels,n_surrogate,int,其中被判为替代受体（WO3 等指示相）的证据条数（v4 口径）,1704,1704
+T01_claims_levels,drops,int,v1b 相对 declared 下调的级数,1704,1704
+T02_evidence_surrogate,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,155,155
+T02_evidence_surrogate,claim_id,str,"论文内 claim 编号（C1, C2, …）",155,155
+T02_evidence_surrogate,provenance,str,this_paper（论文自身工作）/ cited（转述他文）,155,155
+T02_evidence_surrogate,page,int,证据所在 PDF 页码（1 起）,155,155
+T02_evidence_surrogate,quote,str,抽取时保存的原文引文,155,155
+T02_evidence_surrogate,context,str,从原文 JSON 重新切出的引文前后文，用于复核,155,155
+T02_evidence_surrogate,claim_level,str,所属 claim 抽取时等级,155,155
+T02_evidence_surrogate,evidence_index,int,claim 内证据序号（0 起）,155,155
+T02_evidence_surrogate,probe,str,探针/方法标签,155,155
+T02_evidence_surrogate,level,str,该证据条目抽取时等级,155,155
+T02_evidence_surrogate,controls_present,str,抽取时记录的对照类型，分号分隔,155,155
+T02_evidence_surrogate,acceptor,str,claim 的受体键,155,155
+T02_evidence_surrogate,indicator_phase,str,被识别的指示相 WO3 / CuO / Fe2O3 / MoO3,155,155
+T02_evidence_surrogate,donor,str,claim 的供体键,155,155
+T02_evidence_surrogate,acceptor_full,str,受体全名,155,155
+T02_evidence_surrogate,description,str,抽取时的证据描述,155,155
+T02_evidence_surrogate,second_read_verdict,str,第二遍复核结论（见 verdict）,155,155
+T02_evidence_surrogate,second_read_population_check,str,复核判断该证据是否真为替代受体证据：yes / no / unclear,155,155
+T02_evidence_surrogate,second_read_note,str,复核说明,155,155
+T03_her_overpotential,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,167,167
+T03_her_overpotential,paper_role,str,primary（原创研究）/ review（综述）,167,167
+T03_her_overpotential,measurement_id,str,"论文内测量编号（M1, M2, …）",167,167
+T03_her_overpotential,system_id,str,"论文内体系编号（S1, S2, …）",167,167
+T03_her_overpotential,system_label,str,论文原文使用的体系名称,167,167
+T03_her_overpotential,donor_key,str,标准化供体键,167,167
+T03_her_overpotential,acceptor_key,str,标准化受体键,167,167
+T03_her_overpotential,acceptor_family_norm,str,受体家族：reducible_oxide / nonreducible_oxide / metal / carbon / sulfide / carbide / zeolite / mof_or_cof / other,167,167
+T03_her_overpotential,system_key,str,标准化体系键 donor|acceptor，用于跨论文配对,167,167
+T03_her_overpotential,value,float,原文数值（按原文单位）,167,167
+T03_her_overpotential,unit,str,原文单位,167,167
+T03_her_overpotential,bound,str,exact / lower / upper / approx,167,167
+T03_her_overpotential,page,int,证据所在 PDF 页码（1 起）,167,167
+T03_her_overpotential,conditions,json,"测量条件字典（electrolyte, temperature_C, note 等）",167,167
+T03_her_overpotential,note,str,抽取或复核时的说明；释义，不是原文,120,167
+T03_her_overpotential,quote,str,抽取时保存的原文引文,167,167
+T03_her_overpotential,improvement,str,抽取时记录的改进描述,167,167
+T03_her_overpotential,reference_system_id,str,同文参照体系 id,25,167
+T03_her_overpotential,is_reference_system,bool,该行体系是否为论文自设参照（非溢流体系）,167,167
+T03_her_overpotential,electrolyte,str,抽取时电解液原文,125,167
+T03_her_overpotential,electrolyte_class,str,抽取时电解液归类,167,167
+T03_her_overpotential,electrolyte_source,str,电解液信息来源字段,146,167
+T03_her_overpotential,current_density_mA_cm2,str,抽取时从 note/quote 解析的电流密度,159,167
+T03_her_overpotential,potential_V,str,电位（如有）,0,167
+T03_her_overpotential,potential_reference,str,电位参比,0,167
+T03_her_overpotential,claim_application,str,关联 claim 的应用场景,161,167
+T03_her_overpotential,claim_reaction,str,关联 claim 的反应,161,167
+T03_her_overpotential,keep,bool,是否进入 v4 排名分析（复核确认或已更正，且非 OER、非转述值）,167,167
+T03_her_overpotential,electrolyte_class_final,str,复核更正后的电解液归类,167,167
+T03_her_overpotential,current_density_final,str,复核更正后的电流密度 (mA cm-2),159,167
+T03_her_overpotential,second_read_status,str,confirmed / corrected / excluded / not_second_read,167,167
+T03_her_overpotential,value_f,float,|value|，用于排序,167,167
+T04_enhancement_factor,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,117,117
+T04_enhancement_factor,paper_role,str,primary（原创研究）/ review（综述）,117,117
+T04_enhancement_factor,measurement_id,str,"论文内测量编号（M1, M2, …）",117,117
+T04_enhancement_factor,system_id,str,"论文内体系编号（S1, S2, …）",117,117
+T04_enhancement_factor,system_label,str,论文原文使用的体系名称,117,117
+T04_enhancement_factor,donor_key,str,标准化供体键,117,117
+T04_enhancement_factor,acceptor_key,str,标准化受体键,117,117
+T04_enhancement_factor,acceptor_family_norm,str,受体家族：reducible_oxide / nonreducible_oxide / metal / carbon / sulfide / carbide / zeolite / mof_or_cof / other,117,117
+T04_enhancement_factor,system_key,str,标准化体系键 donor|acceptor，用于跨论文配对,117,117
+T04_enhancement_factor,value,float,原文数值（按原文单位）,117,117
+T04_enhancement_factor,unit,str,原文单位,117,117
+T04_enhancement_factor,bound,str,exact / lower / upper / approx,117,117
+T04_enhancement_factor,page,int,证据所在 PDF 页码（1 起）,117,117
+T04_enhancement_factor,conditions,json,"测量条件字典（electrolyte, temperature_C, note 等）",117,117
+T04_enhancement_factor,note,str,抽取或复核时的说明；释义，不是原文,115,117
+T04_enhancement_factor,quote,str,抽取时保存的原文引文,117,117
+T04_enhancement_factor,improvement,str,抽取时记录的改进描述,117,117
+T04_enhancement_factor,reference_system_id,str,同文参照体系 id,84,117
+T04_enhancement_factor,reference_system_label,str,参照体系原文名称,84,117
+T04_enhancement_factor,reference_is_reference_system,str,参照体系是否被标为论文自设参照,84,117
+T04_enhancement_factor,claim_application,str,关联 claim 的应用场景,114,117
+T04_enhancement_factor,claim_reaction,str,关联 claim 的反应,109,117
+T04_enhancement_factor,keep,bool,是否进入 v4 分析,117,117
+T04_enhancement_factor,electrolyte_class_final,str,占位，与 T03 同构；EF 表通常为空,0,117
+T04_enhancement_factor,current_density_final,str,占位，与 T03 同构；EF 表通常为空,0,117
+T04_enhancement_factor,second_read_status,str,confirmed / corrected / excluded / not_second_read,117,117
+T04_enhancement_factor,value_f,float,数值型 EF,117,117
+T04_enhancement_factor,reference_type,str,参照类型：commercial_benchmark / physical_mixture / acceptor_or_donor_alone / other_in_paper_variant（正则归类）,117,117
+T05_wf_barrier_pairs,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,34,34
+T05_wf_barrier_pairs,system_id,str,"论文内体系编号（S1, S2, …）",34,34
+T05_wf_barrier_pairs,x_value,float,|ΔΦ| (eV),34,34
+T05_wf_barrier_pairs,y_value,float,氢迁移势垒 (eV),34,34
+T05_wf_barrier_pairs,definition,str,ΔΦ 定义来源：explicit / inferred / recall(printed_phi_pair) / recall(printed_delta_phi),34,34
+T05_wf_barrier_pairs,method,str,DFT / UPS / cited,34,34
+T05_wf_barrier_pairs,sign,str,恢复的符号（+1 供体功函数更高，-1 受体更高，空=不可恢复）,9,34
+T05_wf_barrier_pairs,signed_x,float,带符号 ΔΦ（供体减受体），仅符号可恢复者,9,34
+T05_wf_barrier_pairs,origin,str,registry（原抽取配对）/ recall（R2 召回补入）,34,34
+T05_wf_barrier_pairs,barrier_kind,str,势垒定义（作者判定）：kinetic（过渡态/NEB/活化能）/ thermodynamic_step（吸附态自由能差）/ definition_unverified；34 对全部经作者核对,34,34
+T05_wf_barrier_pairs,human_check,str,作者人工核对：registry 行为 checked:<kind>；recall 行为 confirmed / rejected:<原因>,34,34
+T05_wf_barrier_pairs,value_conflict,str,作者发现的原文图文冲突：x（ΔΦ）/ y（势垒）/ 空,2,34
+T05_wf_barrier_pairs,conflict_alt_value,float,冲突的另一印出值 (eV),2,34
+T05_wf_barrier_pairs,y_value_v3,float,v3 记录所用势垒值（作者更正前）,34,34
+T05_wf_barrier_pairs,method_v3,str,v3 记录所标方法（作者更正前）,34,34
+T06_wf_sign_records,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,55,55
+T06_wf_sign_records,paper_role,str,primary（原创研究）/ review（综述）,55,55
+T06_wf_sign_records,measurement_id,str,"论文内测量编号（M1, M2, …）",55,55
+T06_wf_sign_records,system_id,str,"论文内体系编号（S1, S2, …）",55,55
+T06_wf_sign_records,system_label,str,论文原文使用的体系名称,55,55
+T06_wf_sign_records,system_key,str,标准化体系键 donor|acceptor，用于跨论文配对,55,55
+T06_wf_sign_records,value,float,原文数值（按原文单位）,55,55
+T06_wf_sign_records,unit,str,原文单位,55,55
+T06_wf_sign_records,bound,str,exact / lower / upper / approx,55,55
+T06_wf_sign_records,page,int,证据所在 PDF 页码（1 起）,55,55
+T06_wf_sign_records,quote,str,抽取时保存的原文引文,55,55
+T06_wf_sign_records,note,str,抽取或复核时的说明；释义，不是原文,38,55
+T06_wf_sign_records,conditions,json,"测量条件字典（electrolyte, temperature_C, note 等）",55,55
+T06_wf_sign_records,context,str,从原文 JSON 重新切出的引文前后文，用于复核,55,55
+T06_wf_sign_records,value_signed_in_record,bool,记录中数值是否带符号,55,55
+T06_wf_sign_records,second_read_verdict,str,第二遍复核结论,55,55
+T06_wf_sign_records,second_read_population_check,str,原文是否给出方向（谁的功函数更高）：yes / no / unclear,55,55
+T06_wf_sign_records,second_read_note,str,复核说明,55,55
+T07_second_read_verdicts,item_key,str,复核条目键：<population>|paper_id|item_id,591,591
+T07_second_read_verdicts,population,str,复核总体 P1–P6 或召回总体 R1–R3（定义见《纳入方法》）,591,591
+T07_second_read_verdicts,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,591,591
+T07_second_read_verdicts,item_id,str,总体内条目 id：claim_id、claim_id|E<证据序号>、measurement_id 或探针名,591,591
+T07_second_read_verdicts,verdict,str,confirmed / field_error_minor / field_error_major / unsupported / cannot_judge,591,591
+T07_second_read_verdicts,field_errors,str,出错字段名，分号分隔,107,591
+T07_second_read_verdicts,corrected_fields,str,复核给出的更正值，`字段=值;…`,128,591
+T07_second_read_verdicts,population_check,str,该条目是否真正属于其总体：yes / no / unclear,591,591
+T07_second_read_verdicts,confidence,str,复核者置信度 high / medium / low,591,591
+T07_second_read_verdicts,note,str,抽取或复核时的说明；释义，不是原文,591,591
+T07_second_read_verdicts,batch,str,复核批次文件名,591,591
+T07_second_read_verdicts,human_verdict,str,与金标准重叠条目的人工判定（如有）,73,591
+T07_second_read_verdicts,reader,str,复核者：model_second_read（Claude 子代理）,591,591
+T08_corrections,item_key,str,复核条目键：<population>|paper_id|item_id,143,143
+T08_corrections,population,str,复核总体 P1–P6 或召回总体 R1–R3（定义见《纳入方法》）,143,143
+T08_corrections,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,143,143
+T08_corrections,item_id,str,总体内条目 id：claim_id、claim_id|E<证据序号>、measurement_id 或探针名,143,143
+T08_corrections,verdict,str,confirmed / field_error_minor / field_error_major / unsupported / cannot_judge,143,143
+T08_corrections,population_check,str,该条目是否真正属于其总体：yes / no / unclear,143,143
+T08_corrections,confidence,str,复核者置信度 high / medium / low,143,143
+T08_corrections,note,str,抽取或复核时的说明；释义，不是原文,143,143
+T08_corrections,actions,str,应用于记录的更正动作，`字段=值;…` 或 `exclude_from_ranking`,143,143
+T09_recall_verdicts,item_key,str,复核条目键：<population>|paper_id|item_id,144,144
+T09_recall_verdicts,population,str,复核总体 P1–P6 或召回总体 R1–R3（定义见《纳入方法》）,144,144
+T09_recall_verdicts,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,144,144
+T09_recall_verdicts,item_id,str,总体内条目 id：claim_id、claim_id|E<证据序号>、measurement_id 或探针名,144,144
+T09_recall_verdicts,verdict,str,confirmed / field_error_minor / field_error_major / unsupported / cannot_judge,144,144
+T09_recall_verdicts,field_errors,str,出错字段名，分号分隔,15,144
+T09_recall_verdicts,corrected_fields,str,复核给出的更正值，`字段=值;…`,15,144
+T09_recall_verdicts,population_check,str,该条目是否真正属于其总体：yes / no / unclear,144,144
+T09_recall_verdicts,confidence,str,复核者置信度 high / medium / low,144,144
+T09_recall_verdicts,note,str,抽取或复核时的说明；释义，不是原文,144,144
+T10_views,analysis,str,K1 替代受体 / K2 单篇配对 / K3 功函数-势垒,318,318
+T10_views,view,str,重算视图名（V0 原样、V1 复核更正、V2 召回补充）,318,318
+T10_views,metric,str,指标名（与 recompute/summary.json 一致）,318,318
+T10_views,value,str,指标值,302,318
+T11_her_strata,electrolyte_class,str,电解液归类,8,8
+T11_her_strata,current_density_mA_cm2,str,电流密度 (mA cm-2),8,8
+T11_her_strata,rows,int,层内测量行数,8,8
+T11_her_strata,papers,int,层内论文数,8,8
+T11_her_strata,spillover_rows,int,非参照（溢流）体系行数,8,8
+T11_her_strata,spillover_papers,int,非参照体系论文数,8,8
+T11_her_strata,reference_rows,int,论文自设参照行数,8,8
+T11_her_strata,spill_min_mV,float,溢流体系过电位最小值,8,8
+T11_her_strata,spill_median_mV,float,溢流体系过电位中位数,8,8
+T11_her_strata,spill_max_mV,float,溢流体系过电位最大值,8,8
+T11_her_strata,spill_iqr_mV,float,溢流体系过电位四分位距,8,8
+T11_her_strata,papers_with_in_cell_reference,int,同层内同时有溢流体系与自设参照的论文数,8,8
+T11_her_strata,in_paper_wins,int,其中溢流体系过电位更低的论文数,8,8
+T11_her_strata,in_paper_gain_median_mV,float,篇内增益（参照 − 溢流）中位数,6,8
+T11_her_strata,in_paper_gain_max_mV,float,篇内增益最大值,6,8
+T11_her_strata,same_material_in_2plus_papers,int,同层内出现于 ≥2 篇的 system_key 数,8,8
+T11_her_strata,same_material_detail,str,上项明细,0,8
+T11_her_strata,distinct_system_keys,int,层内不同 system_key 数,8,8
+T12_ef_strata,application,str,应用场景,9,9
+T12_ef_strata,reference_type,str,参照类型（见 T04）,9,9
+T12_ef_strata,rows,int,层内行数,9,9
+T12_ef_strata,papers,int,层内论文数,9,9
+T12_ef_strata,ef_min,float,EF 最小值,9,9
+T12_ef_strata,ef_median,float,EF 中位数,9,9
+T12_ef_strata,ef_max,float,EF 最大值,9,9
+T12_ef_strata,ef_gt_1_share,float,EF>1 的行占比,9,9
+T12_ef_strata,distinct_system_keys,int,不同 system_key 数,9,9
+T12_ef_strata,same_material_in_2plus_papers,int,出现于 ≥2 篇的 system_key 数,9,9
+T12_ef_strata,acceptor_families,int,受体家族数,9,9
+T13_within_paper_concordance,paper_id,str,论文编号 HSP_0001–HSP_0374；与资料包 `03_语料来源说明.md` 一致,5,5
+T13_within_paper_concordance,n_pairs,int,该文自身的 ΔΦ–势垒配对数,5,5
+T13_within_paper_concordance,origin,str,配对来源 registry / recall,5,5
+T13_within_paper_concordance,within_paper_rho,float,篇内 Spearman ρ（2 对时取 ±1）,5,5
+T13_within_paper_concordance,concordant,bool,篇内 |ΔΦ| 与势垒是否同向,5,5

@@ -1,0 +1,7 @@
+x,y,n,papers,rho,ci_low,ci_high,p
+work_function_difference,migration_barrier,20,11,0.6625,0.3029,0.9108,0.002
+delta_G_H,migration_barrier,39,31,0.1167,-0.2298,0.4638,0.4618
+delta_G_H,overpotential_mV,35,32,0.1385,-0.2009,0.4291,0.4168
+abs_delta_G_H,migration_barrier,27,22,0.1887,-0.2069,0.5351,0.3518
+abs_delta_G_H,overpotential_mV,22,20,-0.1532,-0.4912,0.3511,0.4973
+h_adsorption_energy,migration_barrier,31,26,0.0744,-0.3918,0.4765,0.6842
